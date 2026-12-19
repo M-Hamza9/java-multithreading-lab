@@ -1,0 +1,11 @@
+# Compiled Java files
+*.class
+out/
+
+# Log files
+*.log
+thread-log.txt
+
+# IntelliJ files
+.idea/
+*.iml

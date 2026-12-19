@@ -1,9 +1,7 @@
 class Buffer {
-
     int data;
     boolean available = false;
 
-    // Producer method
     synchronized void produce(int value)
             throws InterruptedException {
 
@@ -18,8 +16,6 @@ class Buffer {
 
         notifyAll();
     }
-
-    // Consumer method
     synchronized void consume()
             throws InterruptedException {
 
